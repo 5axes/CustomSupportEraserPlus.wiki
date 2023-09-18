@@ -12,7 +12,7 @@ This plugin offer now much more possibilities :
 - Visualisation of the support eraser on the total height
 
 
-The initial version was tested on Cura 4.8 but last release tested from 4.8 to 5.3
+The initial version was tested on Cura 4.8 but last release tested from 4.8 to 5.4
 
 ![View plugin](./images/plugin.jpg)
 
@@ -62,7 +62,8 @@ Select the type of support to create with the buttons in the support plugin inte
 
 ## Modifications
 
-- Version 1.00 : Initial Release
+- Version 1.0.0 : Initial Release
+- Version 1.1.0 : Introduce translation ( French translation available for this plugin)
 
 # Youtube Video
 
