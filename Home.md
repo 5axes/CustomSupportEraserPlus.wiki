@@ -14,7 +14,7 @@ This plugin offer now much more possibilities :
 
 The initial version was tested on Cura 4.8 but last release tested from 4.8 to 5.4
 
-![View plugin](./images/plugin.jpg)
+![View plugin](https://github.com/5axes/CustomSupportEraserPlus/blob/main/images/plugin.jpg)
 
 ## Installation
 
@@ -24,7 +24,7 @@ Download the latest release from this [repository](https://github.com/5axes/Cust
 
 Drop the curapackage according to your Cura release in the 3d viewport in Cura as if you were opening a 3d model. You will then be prompted to restart Cura.
 
-![Manual Install](./images/Restart.jpg)
+![Manual Install](https://github.com/5axes/CustomSupportEraserPlus/blob/main/images/Restart.jpg)
 
 ### Automatic installation for Cura 4.X and Cura 5.X
 
@@ -44,11 +44,11 @@ First, make sure your Cura version is 4.8 or newer. This plugin is now avalaible
 * Change the value for the support *Size* in numeric input field in the tool panel if necessary
 
 
-![Numeric input field in the tool panel](./images/option_n.jpg)
+![Numeric input field in the tool panel](https://github.com/5axes/CustomSupportEraserPlus/blob/main/images/option_n.jpg)
 
 Select the type of support to create with the buttons in the support plugin interface :
 
-![Support type selection](./images/button.jpg)
+![Support type selection](https://github.com/5axes/CustomSupportEraserPlus/blob/main/images/button.jpg)
 
 - Click anywhere on the model to place support eraser there
 * The length of the support is automaticaly set from the pick point to the construction plate if the option "Reach Build Plate" is active.
